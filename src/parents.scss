@@ -63,7 +63,6 @@ $pale: #e9fcf3;
 .parents-carousel-prev img { transform: scaleY(-1); }
 .parents-carousel-next img { transform: rotate(180deg); }
 
-.parents-release { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 32px 40px; background: $mint; h3 { font-size: 20px; line-height: 29px; margin-bottom: 8px; } p { line-height: 22px; } .button { flex-shrink: 0; width: 244px; min-height: 56px; } }
 .parents-school { margin-top: 64px; display: grid; grid-template-columns: 440px minmax(0,1fr); grid-template-rows: auto auto auto; gap: 24px 48px; padding: 40px 48px 24px 0; border-top: 8px solid $orange; border-radius: 16px; background: #f5f5f5; overflow: hidden;
   > h3 { grid-column: 2; text-align: center; color: $orange; font-size: 20px; line-height: 1.5; }
 }
@@ -74,24 +73,14 @@ $pale: #e9fcf3;
 }
 .parents-school-divider { display: none; }
 .parents-school-description { grid-column: 2; a { display: block; color: $orange; text-decoration: underline; text-align: right; margin-top: 16px; font-weight: 400; line-height: 25px; } }
-.parents-crowdfunding { padding-block: 64px; position: relative; background: #fff1e2; overflow: hidden; .parents-scenery { width: 1466px; height: 790px; left: calc(50% - 733px); top: -149.5px; } }
-.parents-campaign { position: relative; border: 4px solid $orange; background: #fff; display: grid; grid-template-columns: 500px minmax(0,1fr); }
-.parents-campaign-photo { position: relative; overflow: hidden; height: 300px; > img { width: 500px; height: 334px; position: absolute; top: -28px; left: 0; object-fit: cover; } }
-.parents-campfire { position: absolute; top: 209px; left: 50%; transform: translateX(-50%); width: 192px; height: 42px; display: grid; place-items: center; background: #fff; border-radius: 999px; }
-.parents-campfire-logo { width: 137.923px; height: 20px; position: relative; display: block;
-  .campfire-wordmark { position: absolute; width: 115.863px; height: 16.003px; left: 22.06px; top: 2.2px; }
-  .campfire-flame-base { position: absolute; width: 17.379px; height: 22.031px; left: -1px; top: -1.02px; mask-image: url('/assets/parents/desktop/rectangle.svg'),url('/assets/parents/desktop/rectangle1.svg'),url('/assets/parents/desktop/rectangle1.svg'); mask-position: .998px 1.02px,0 .02px,0 .02px; mask-size: 15.357px 19.999px,17.34px 21.999px,17.34px 21.999px; mask-repeat: no-repeat; img { width: 100%; height: 100%; } }
-  .campfire-flame-light { position: absolute; width: 9.718px; height: 15.407px; left: 3.89px; top: -1.02px; mask-image: url('/assets/parents/desktop/rectangle3.svg'),url('/assets/parents/desktop/rectangle4.svg'),url('/assets/parents/desktop/rectangle4.svg'); mask-position: 1.027px 1.02px,.041px .02px,.041px .02px; mask-size: 7.638px 13.391px,9.608px 15.391px,9.608px 15.391px; mask-repeat: no-repeat; img { width: 100%; height: 100%; } }
+.parents-hero-download { display: flex; flex-direction: column; align-items: center; gap: 12px; > p { color: $green; font-size: 15px; line-height: 18px; font-weight: 700; } }
+.parents-store-badges { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; list-style: none; padding: 0; margin: 0;
+  a { display: block; border-radius: 8px; transition: opacity .2s; &:hover { opacity: .8; } &:focus-visible { outline: 3px solid $orange; outline-offset: 3px; } }
+  img { display: block; width: auto; height: 50px; }
 }
-.parents-campaign-content { display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
-.parents-campaign-heading { text-align: center; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 12px 12px 0; gap: 4px; > p { line-height: 1.5; } h2 { color: $orange; font-size: 32px; line-height: 1.5; white-space: nowrap; } .parents-campaign-dates { color: $orange; font-size: 24px; font-weight: 700; line-height: 23px; margin-top: 12px; } }
-.parents-campaign-divider { width: min(480px,calc(100% - 40px)); height: 0; margin-inline: auto; img { width: 100%; height: 3px; transform: translateY(-3px); } }
-.parents-campaign-actions { display: flex; align-items: center; justify-content: center; gap: 20px; padding: 20px; .button { padding: 20px 24px; font-weight: 900; } }
-.parents-campaign-gift { display: flex; align-items: center; gap: 12px; white-space: nowrap; > span { flex: 0 0 72px; width: 72px; height: 72px; border: 2px solid $orange; border-radius: 50%; display: flex; align-items: center; img { width: 100%; height: auto; } } }
-.parents-signup { background: $green; .enquiry-form { background: #fff; > .button { min-width: 344px; } } .form-field input,.form-field select { background: rgba(18,18,18,.05); } }
-.parents-signup-heading { text-align: center; color: #fff; margin-bottom: 40px; h2 { color: #fff; margin-bottom: 24px; line-height: 1.5; } p { line-height: 18px; } }
-.parents-consent { width: 100%; > p { margin-top: 15px; font-size: 15px; line-height: 2; color: #666; } a { color: #121212; text-decoration: underline; text-underline-offset: 3px; } }
-.parents-signup select { width: 100%; min-width: 0; height: 56px; border: 1px solid #ededed; border-radius: 8px; padding: 16px; color: #555; font: 500 15px/22px 'Noto Sans JP Variable',sans-serif; cursor: pointer; &:focus-visible { outline: 3px solid $orange; outline-offset: 3px; } }
+.parents-store-badges-large { gap: 16px; img { height: 60px; } }
+.parents-download { background: $green; }
+.parents-download-heading { text-align: center; color: #fff; margin-bottom: 40px; h2 { color: #fff; margin-bottom: 24px; line-height: 1.5; } p { line-height: 1.5; } }
 .parents-sources .first-source { max-width: none; }
 @media (min-width: 768px) and (max-width: 1199px) {
   .parents-hero-grid { grid-template-columns: minmax(0,1fr) minmax(0,1.2fr); gap: 36px; padding-inline: 0; }
@@ -105,15 +94,13 @@ $pale: #e9fcf3;
   .parents-steps h3 { font-size: 17px; }
   .parents-school { grid-template-columns: 36% minmax(0,1fr); gap: 24px; padding-right: 24px; }
   .parents-school-stats { gap: 8px; > div { width: 110px; height: 110px; flex-basis: 110px; } strong { font-size: 20px; } }
-  .parents-campaign { grid-template-columns: 42% minmax(0,1fr); }
-  .parents-campaign-photo > img { left: 50%; transform: translateX(-50%); }
-  .parents-campaign-heading h2 { font-size: clamp(20px,2.2vw,28px); } .parents-campaign-heading > p { font-size: 12px; }
-  .parents-campaign-actions { padding-inline: 12px; gap: 12px; .button { padding-inline: 12px; font-size: 13px; } }
-  .parents-campaign-gift { font-size: 12px; gap: 8px; > span { width: 48px; height: 48px; flex-basis: 48px; } }
 }
 @media (max-width: 767px) {
   .parents-page { .header-actions > .button-orange { width: 156px; padding: 12px 8px; } .section-heading { margin-bottom: 24px; } }
   .parents-intro { font-size: 15px; }
+  .parents-store-badges img { height: 44px; }
+  .parents-store-badges-large img { height: 52px; }
+  .parents-download-heading { margin-bottom: 24px; h2 { font-size: 24px; margin-bottom: 8px; } p { font-size: 15px; } }
   .parents-hero { padding-block: 20px 40px; .parents-scenery { width: 2077px; height: 1119px; left: calc(50% - 1038px); top: calc(50% - 558.5px); } }
   .parents-hero-grid { min-height: 0; display: flex; flex-direction: column; gap: 24px; padding: 0; }
   .parents-hero-copy { width: 100%; transform: none; h1 { font-size: 15px; line-height: 1.6; white-space: normal; } > p { line-height: 1.8; } }
@@ -145,40 +132,21 @@ $pale: #e9fcf3;
   .parents-shop-image { height: 130px; img { width: 241px; height: 130px; } }
   .parents-shop-copy { min-height: 146px; }
   .parents-carousel-controls { margin-top: 24px; }
-  .parents-release { flex-direction: column; gap: 16px; padding: 20px; align-items: stretch; h3 { font-size: 18px; line-height: 1.7; text-align: center; } p { font-size: 13px; line-height: 1.5; } .button { width: 100%; font-size: 13px; } }
   .parents-school { display: flex; flex-direction: column; gap: 0; padding: 20px; margin-top: 40px; > h3 { font-size: 18px; line-height: 1.5; margin-bottom: 16px; } }
   .parents-school-photo { height: 203px; min-height: 0; margin: 0; border-radius: 16px 16px 0 0; img { width: 417px; height: 278px; left: calc(50% + 17.5px); top: calc(50% + 38px); } }
   .parents-school-stats { background: #fff1e2; border-radius: 0 0 16px 16px; padding-block: 16px; gap: 8px; > div { width: 88px; flex-basis: 88px; height: auto; background: none; border-radius: 0; gap: 12px; } p { font-weight: 500; } strong { font-size: 18px; letter-spacing: -.36px; } small { font-size: 13px; } p,strong { text-box-trim: trim-both; text-box-edge: cap alphabetic; } }
   .parents-school-divider { display: block; width: 0; height: 32px; img { transform: rotate(90deg); transform-origin: top left; } }
   .parents-school-description { margin-top: 16px; a { font-size: 15px; } }
-  .parents-crowdfunding .parents-scenery { width: 1558px; height: 840px; left: calc(50% - 779px); top: calc(50% - 404.5px); }
-  .parents-campaign { display: flex; flex-direction: column; }
-  .parents-campaign-photo { width: 100%; height: 200px; > img { width: 100%; height: auto; aspect-ratio: 342 / 228; } }
-  .parents-campfire { top: 125px; width: 140px; height: 30px; }
-  .parents-campfire-logo { width: 110.352px; height: 16.001px;
-    .campfire-wordmark { width: 92.702px; height: 12.804px; left: 17.65px; top: 1.76px; }
-    .campfire-flame-base { width: 13.905px; height: 17.627px; left: -.8px; top: -.82px; mask-image: url('/assets/parents/mobile/rectangle.svg'),url('/assets/parents/mobile/rectangle1.svg'),url('/assets/parents/mobile/rectangle1.svg'); mask-position: .799px .814px,0 .016px,0 .016px; mask-size: 12.287px 16.002px,13.874px 17.602px,13.874px 17.602px; }
-    .campfire-flame-light { width: 7.776px; height: 12.327px; left: 3.12px; top: -.82px; mask-image: url('/assets/parents/mobile/rectangle3.svg'),url('/assets/parents/mobile/rectangle4.svg'),url('/assets/parents/mobile/rectangle4.svg'); mask-position: .822px .814px,.033px .016px,.033px .016px; mask-size: 6.111px 10.715px,7.688px 12.314px,7.688px 12.314px; }
-  }
-  .parents-campaign-content { width: 100%; gap: 4px; }
-  .parents-campaign-heading { padding: 24px 20px 20px; > p { font-size: 13px; line-height: 1.5; } h2 { font-size: 20px; line-height: 1.5; } .parents-campaign-dates { font-size: 13px; } }
-  .parents-campaign-actions { flex-direction: column; gap: 20px; .button { width: 100%; font-size: 13px; padding: 16px 24px; } }
-  .parents-campaign-gift { gap: 8px; font-size: 13px; > span { width: 48px; height: 48px; flex-basis: 48px; } }
   .parents-faq .section-heading { margin-bottom: 24px; }
   .parents-faq .faq-list { h3 { line-height: 22px; } h3 > span,.faq-answer > span { line-height: 23px; } .faq-answer p { line-height: 23px; } }
-  .parents-signup-heading { h2 { font-size: 24px; line-height: 1.5; min-height: 48px; align-content: center; margin-bottom: 8px; } p { font-size: 15px; line-height: 18px; } }
-  .parents-signup { .enquiry-form > .button { min-width: 0; min-height: 55px; font-size: 13px; } .form-field input,select { height: 53px; } .form-field label { line-height: 22px; } .required-label { line-height: 19px; } }
-  .parents-consent { > p { font-size: 13px; } .form-consent { justify-content: flex-start; font-size: 15px; } }
   .parents-sources { display: none; }
 }
 @media (max-width: 374px) {
-  .parents-page .header-actions > .button-orange { width: 136px; font-size: 13px; }
+  .parents-page .header-actions > .button-orange { width: 136px; padding-inline: 4px; font-size: 12px; }
   .parents-trust-company p { font-size: 10px; }
   .parents-promise h2 { font-size: 22px; }
   .parents-problem p,.parents-solution p { padding: 20px 16px; font-size: 13px; }
   .parents-strengths h2 { font-size: 22px; }
   .parents-steps h3 { font-size: 15px; }
   .parents-school-stats { gap: 6px; > div { width: 72px; flex-basis: 72px; } strong { font-size: 16px; } p,small { font-size: 11px; } }
-  .parents-campaign-heading { padding-inline: 8px; h2 { font-size: 17px; } }
-  .parents-consent .form-consent { font-size: 13px; }
 }

@@ -83,7 +83,7 @@ Live collection and GA4 account settings require verification after deployment; 
 - `src/styles.scss`: design tokens, layouts, and responsive styles.
 - `src/main.js`: mobile navigation, link handling, and the inquiry form integration point.
 - `src/carousel.js`: shared carousel controls and pagination for both landing pages.
-- `templates/parents.html`, `src/parents.scss`, and `src/parents.js`: parent landing page, responsive styles, shop carousel, and release notification form.
+- `templates/parents.html`, `src/parents.scss`, and `src/parents.js`: parent landing page, responsive styles, shop carousel, and App Store / Google Play download buttons.
 - `src/config.js`: destinations to configure before launch.
 - `src/partials/`: shared HTML header and footer.
 - `templates/`: announcement archive, article, and inquiry form layouts.
@@ -92,7 +92,7 @@ Live collection and GA4 account settings require verification after deployment; 
 - `public/assets/`: original images and SVGs downloaded from Figma.
 - Noto Sans JP and Poppins are bundled locally through Fontsource.
 
-Sponsor buttons lead to `/contact/`; the news archive is at `/news/`, and the privacy policy is at `/privacy/`. `src/config.js` can override these destinations. The parent page is at `/parents/`, with links back to the sponsor page. Its CAMPFIRE button links to https://camp-fire.jp/projects/963630. The commercial disclosure destination shows a preparation notice until configured.
+Sponsor buttons lead to `/contact/`; the news archive is at `/news/`, and the privacy policy is at `/privacy/`. `src/config.js` can override these destinations. The parent page is at `/parents/`, with links back to the sponsor page. Its App Store and Google Play badges (in the hero and the `#download` section) read `appStore` and `googlePlay` from `src/config.js`; while either is empty, its badge shows the preparation notice. The badge artwork in `public/assets/parents/store/` is the official Apple and Google artwork and must not be altered. The commercial disclosure destination shows a preparation notice until configured.
 
 ## Adding an announcement
 
